@@ -488,8 +488,8 @@ const PRODUCTS = [
 ];
 
 const SHEETS_CONFIG = {
-  scriptUrl: "https://script.google.com/macros/s/AKfycbzLmc1aW6_EYcQLW8EcABdU-M3xGe1Iw3EiYkXULLqf2r0RF9W4eCY3QGTf_aXJhcho/exec",
-  deploymentId: "AKfycbzLmc1aW6_EYcQLW8EcABdU-M3xGe1Iw3EiYkXULLqf2r0RF9W4eCY3QGTf_aXJhcho",
+  scriptUrl: "https://script.google.com/macros/s/AKfycbyuAcvPo1G7w27O2XexaepgF55UEzHGobKULy5VHOAkvL7I3NZIPp2triqPx6Wx84k/exec",
+  deploymentId: "AKfycbyuAcvPo1G7w27O2XexaepgF55UEzHGobKULy5VHOAkvL7I3NZIPp2triqPx6Wx84k",
   catalogPage: "Catalogo",
   clientePage: "Cliente",
   detallePage: "DetallePedido",
